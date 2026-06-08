@@ -1,0 +1,21 @@
+[package]
+name = "model-catalog-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "CLI for generating a canonical model catalog JSON from live provider APIs."
+
+[[bin]]
+name = "model-catalog"
+path = "src/main.rs"
+
+[dependencies]
+model-catalog = { path = "../model-catalog" }
+tokio.workspace = true
+clap.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+serde_json.workspace = true
