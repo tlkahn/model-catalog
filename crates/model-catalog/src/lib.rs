@@ -7,4 +7,5 @@
 //! - `providers` — per-provider implementations
 //! - `catalog`   — orchestrator: query providers → merge pricing → output
 
+pub mod pricing;
 pub mod schema;
