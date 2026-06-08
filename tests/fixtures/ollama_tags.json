@@ -1,0 +1,49 @@
+{
+  "models": [
+    {
+      "name": "llama3.2:latest",
+      "model": "llama3.2:latest",
+      "modified_at": "2024-09-25T12:00:00.000000000-07:00",
+      "size": 2019393189,
+      "digest": "a80c4f17acd5b9c2f7e6e1f3a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": ["llama"],
+        "parameter_size": "3.2B",
+        "quantization_level": "Q4_K_M"
+      }
+    },
+    {
+      "name": "qwen2.5-coder:7b",
+      "model": "qwen2.5-coder:7b",
+      "modified_at": "2024-11-12T09:30:00.000000000-07:00",
+      "size": 4683073184,
+      "digest": "b91d5e28bde6cad3f8e7f2a4b3c5d6e7f8091a2b3c4d5e6f7081920a3b4c5d6e7f8",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": ["qwen2"],
+        "parameter_size": "7.6B",
+        "quantization_level": "Q4_K_M"
+      }
+    },
+    {
+      "name": "nomic-embed-text:latest",
+      "model": "nomic-embed-text:latest",
+      "modified_at": "2024-08-01T08:00:00.000000000-07:00",
+      "size": 274302450,
+      "digest": "c02e6f39cef7dbe4091820b5c6d7e8f9001b2c3d4e5f60718293a4b5c6d7e8f90",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "nomic-bert",
+        "families": ["nomic-bert"],
+        "parameter_size": "137M",
+        "quantization_level": "F16"
+      }
+    }
+  ]
+}
