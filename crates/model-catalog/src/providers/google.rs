@@ -56,7 +56,11 @@ pub fn parse_models(bytes: &[u8]) -> Result<Vec<RawModel>, ProviderError> {
         .into_iter()
         .map(|m| {
             // Google ids are namespaced as `models/<id>`; strip the prefix.
-            let id = m.name.strip_prefix("models/").unwrap_or(&m.name).to_string();
+            let id = m
+                .name
+                .strip_prefix("models/")
+                .unwrap_or(&m.name)
+                .to_string();
             RawModel {
                 id,
                 label: m.display_name,

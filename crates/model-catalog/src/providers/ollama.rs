@@ -67,7 +67,11 @@ impl OllamaProvider {
     /// Build the full tags endpoint URL, tolerating a trailing slash on the
     /// configured base URL.
     fn tags_url(&self) -> String {
-        format!("{}{}", self.base_url.trim_end_matches('/'), OLLAMA_TAGS_PATH)
+        format!(
+            "{}{}",
+            self.base_url.trim_end_matches('/'),
+            OLLAMA_TAGS_PATH
+        )
     }
 }
 
@@ -143,8 +147,7 @@ mod tests {
     #[test]
     fn ollama_ids_use_name_field_verbatim() {
         let models = parse_models(&fixture_bytes()).unwrap();
-        let ids: std::collections::BTreeSet<String> =
-            models.iter().map(|m| m.id.clone()).collect();
+        let ids: std::collections::BTreeSet<String> = models.iter().map(|m| m.id.clone()).collect();
         let expected: std::collections::BTreeSet<String> = [
             "llama3.2:latest",
             "qwen2.5-coder:7b",

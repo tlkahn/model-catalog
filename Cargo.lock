@@ -633,8 +633,11 @@ name = "model-catalog-cli"
 version = "0.1.0"
 dependencies = [
  "anyhow",
+ "async-trait",
+ "chrono",
  "clap",
  "model-catalog",
+ "reqwest",
  "serde_json",
  "tokio",
  "tracing",
