@@ -8,4 +8,6 @@
 //! - `catalog`   — orchestrator: query providers → merge pricing → output
 
 pub mod pricing;
+pub mod provider;
+pub mod providers;
 pub mod schema;
