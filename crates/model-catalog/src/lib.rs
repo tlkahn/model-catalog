@@ -6,3 +6,5 @@
 //! - `provider`  — the `Provider` trait + `RawModel`
 //! - `providers` — per-provider implementations
 //! - `catalog`   — orchestrator: query providers → merge pricing → output
+
+pub mod schema;
